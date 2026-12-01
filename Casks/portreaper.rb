@@ -5,8 +5,8 @@
 # last pair written into it by hand (0.4.0); the tap's copy is the one `brew` reads. Everything else changes in
 # the template first: the next release overwrites the tap's copy.
 cask "portreaper" do
-  version "0.5.2"
-  sha256 "eecdd4a3c3fd22dfeafa97ddf254973db68fa3831d948fd992e8270622123666"
+  version "0.6.0"
+  sha256 "60d95cf067879ef722767abbbdf8c8896686ea121b29c3b22c27fc1f9b299dc2"
 
   url "https://github.com/amitgal45/portreaper/releases/download/v#{version}/PortReaper_#{version}_universal.dmg"
   name "PortReaper"
